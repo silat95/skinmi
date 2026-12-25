@@ -1599,6 +1599,20 @@ html.reading,html.reading body{overflow:hidden}
 }
 @media (prefers-reduced-motion:reduce){.jr.is-on .jr__st--hi .jr__node{animation:none}}
 .member__ph--img img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+/* Boutons de réservation : plus visibles */
+.btn.js-wa{font-weight:600;position:relative;overflow:hidden;isolation:isolate}
+.btn--primary.js-wa{background:linear-gradient(135deg,#93304A 0%,#7A2839 45%,#5E1A2B 100%);box-shadow:0 0 0 3px rgba(240,211,216,.95),0 16px 36px -10px rgba(122,40,57,.8)}
+.btn--primary.js-wa:hover{background:linear-gradient(135deg,#A0364F 0%,#86304A 45%,#661F2F 100%);transform:translateY(-2px) scale(1.02);box-shadow:0 0 0 4px #F0D3D8,0 20px 40px -10px rgba(122,40,57,.85)}
+.btn--light.js-wa{background:#F0D3D8;color:#7A2839;box-shadow:0 0 0 3px rgba(240,211,216,.35),0 16px 36px -12px rgba(20,4,8,.6)}
+.btn--light.js-wa:hover{background:#fff;transform:translateY(-2px) scale(1.02)}
+.btn--primary.js-wa svg{color:#4BE07F}
+.btn.js-wa::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.38) 50%,transparent 65%);transform:translateX(-120%);animation:waShine 4.5s ease-in-out 1.5s infinite}
+@keyframes waShine{0%,62%{transform:translateX(-120%)}82%,100%{transform:translateX(120%)}}
+.hero__cta .btn.js-wa,.final .btn.js-wa{animation:waPulse 2.6s ease-out 2s infinite}
+@keyframes waPulse{0%{box-shadow:0 0 0 3px rgba(240,211,216,.95),0 0 0 3px rgba(122,40,57,.45),0 16px 36px -10px rgba(122,40,57,.8)}70%{box-shadow:0 0 0 3px rgba(240,211,216,.95),0 0 0 18px rgba(122,40,57,0),0 16px 36px -10px rgba(122,40,57,.8)}100%{box-shadow:0 0 0 3px rgba(240,211,216,.95),0 0 0 3px rgba(122,40,57,0),0 16px 36px -10px rgba(122,40,57,.8)}}
+.final .btn.js-wa{animation-name:waPulseL}
+@keyframes waPulseL{0%{box-shadow:0 0 0 3px rgba(240,211,216,.35),0 0 0 3px rgba(240,211,216,.5)}70%{box-shadow:0 0 0 3px rgba(240,211,216,.35),0 0 0 18px rgba(240,211,216,0)}100%{box-shadow:0 0 0 3px rgba(240,211,216,.35),0 0 0 3px rgba(240,211,216,0)}}
+@media (prefers-reduced-motion:reduce){.btn.js-wa::after,.hero__cta .btn.js-wa,.final .btn.js-wa{animation:none}}
 .foot__legal{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px solid rgba(245,237,225,.14);font-size:.82rem;color:rgba(245,237,225,.72)}
 @media (max-width:860px){.team--2{grid-template-columns:1fr;max-width:460px}}
 </style>
