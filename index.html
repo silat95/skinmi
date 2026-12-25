@@ -1,4 +1,4 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="SkinMi : ateliers K-Beauty en petit groupe. Analyse de peau, rituel coréen étape par étape, soin du visage et brunch. Votre peau, révélée."><meta name="theme-color" content="#7A2839"><meta property="og:type" content="website"><meta property="og:title" content="SkinMi · Ateliers K-Beauty"><meta property="og:description" content="Analyse de peau, rituel K-Beauty et brunch, en petit groupe. Votre peau, révélée."><meta property="og:image" content="og-image.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><title>SkinMi · Ateliers K-Beauty</title>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="SkinMi : le Rituel Cocon, en petit comité de 2 à 3 personnes. Massage Yun du visage, analyse de peau, massage crânien et finale au choix. Votre peau, révélée."><meta name="theme-color" content="#7A2839"><meta property="og:type" content="website"><meta property="og:title" content="SkinMi · Le Rituel Cocon"><meta property="og:description" content="Massage Yun du visage, analyse de peau et rituel de détente, en petit comité. Votre peau, révélée."><meta property="og:image" content="og-image.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><title>SkinMi · Le Rituel Cocon</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300..700&family=Noto+Sans+KR:wght@300;400&display=swap">
@@ -1493,6 +1493,28 @@ html.reading,html.reading body{overflow:hidden}
 .member__link:hover{text-decoration-thickness:2px}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .team--2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:860px;margin-inline:auto}
+/* Tarifs + Quand ? */
+.prices__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);align-items:stretch}
+.pcard{background:#fff;border:1px solid rgba(122,40,57,.16);border-radius:var(--r-tile);padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:6px;box-shadow:0 18px 40px -30px rgba(76,19,34,.45)}
+.pcard__k{font-family:var(--f-body,inherit);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--wine);margin:0}
+.pcard__p{font-family:var(--f-display);font-weight:600;font-size:clamp(2.4rem,4vw,3.1rem);line-height:1;color:var(--wine);margin:10px 0 0}
+.pcard__s{color:var(--muted);margin:0 0 12px;font-size:.95rem}
+.pcard__l{list-style:none;margin:auto 0 0;padding:14px 0 0;border-top:1px dashed rgba(122,40,57,.3);display:grid;gap:8px;font-size:.95rem}
+.pcard__l li{padding-left:18px;position:relative}
+.pcard__l li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;background:#F0D3D8;box-shadow:inset 0 0 0 1.5px var(--wine)}
+.pcard--hi{background:#7A2839;border-color:#7A2839;color:var(--ivory);transform:translateY(-8px);box-shadow:0 26px 50px -26px rgba(76,19,34,.75)}
+.pcard--hi .pcard__k,.pcard--hi .pcard__p{color:var(--ivory)}
+.pcard--hi .pcard__s{color:rgba(245,237,225,.8)}
+.pcard--hi .pcard__l{border-top-color:rgba(245,237,225,.3)}
+.pcard--hi .pcard__l li::before{background:#F0D3D8;box-shadow:none}
+.when{margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px clamp(18px,3vw,36px);align-items:center;background:#F0D3D8;border-radius:var(--r-tile);padding:clamp(18px,2.6vw,28px) clamp(20px,3vw,34px)}
+.when h3{color:var(--wine);margin:0;font-size:clamp(1.5rem,2.6vw,2rem)}
+.when ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.when b{color:var(--wine)}
+.prices__legal{margin:18px 0 0;font-size:.86rem;color:var(--muted);text-align:center}
+.stack__plus small{font-style:italic}
+.flow__yun{font-style:italic}
+@media (max-width:900px){.prices__grid{grid-template-columns:minmax(0,1fr);max-width:480px;margin-inline:auto}.pcard--hi{transform:none}.when{grid-template-columns:minmax(0,1fr)}.when .btn{justify-self:start}}
 .foot__legal{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px solid rgba(245,237,225,.14);font-size:.82rem;color:rgba(245,237,225,.72)}
 @media (max-width:860px){.team--2{grid-template-columns:1fr;max-width:460px}}
 </style>
@@ -1504,15 +1526,16 @@ html.reading,html.reading body{overflow:hidden}
       <a href="#concept">Le concept</a>
       <a href="#deroule">Le déroulé</a>
       <a href="#inclus">Ce qui est inclus</a>
+      <a href="#tarifs">Tarifs</a>
       <a href="#marques">Les marques</a>
       <a href="#actifs">Les actifs tendance 2026</a>
       <a href="#equipe">L'équipe</a>
       <a href="#questions">Questions</a>
     </nav>
     <div class="nav__actions">
-    <a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20ma%20place%20pour%20le%20prochain%20atelier." target="_blank" rel="noopener">
+    <a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20mon%20Rituel%20Cocon." target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.2 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2c0 1.2.9 2.4 1 2.5.1.2 1.7 2.6 4.2 3.7 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.4Z"/></svg>
-      <span>Réserver<span class="long"> ma place</span></span>
+      <span>Réserver<span class="long"> mon rituel</span></span>
     </a>
     <button type="button" class="nav__burger" id="navBurger" aria-expanded="false" aria-controls="navPanel" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
     </div>
@@ -1522,6 +1545,7 @@ html.reading,html.reading body{overflow:hidden}
       <a href="#concept">Le concept</a>
       <a href="#deroule">Le déroulé</a>
       <a href="#inclus">Ce qui est inclus</a>
+      <a href="#tarifs">Tarifs</a>
       <a href="#marques">Les marques</a>
       <a href="#actifs">Les actifs tendance 2026</a>
       <a href="#incontournables">Le guide des actifs</a>
@@ -1529,7 +1553,7 @@ html.reading,html.reading body{overflow:hidden}
       <a href="#blog">Le blog</a>
       <a href="#equipe">L'équipe</a>
       <a href="#questions">Questions</a>
-      <a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20ma%20place%20pour%20le%20prochain%20atelier." target="_blank" rel="noopener">Réserver ma place sur WhatsApp</a>
+      <a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20mon%20Rituel%20Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon sur WhatsApp</a>
     </nav>
   </div>
 </header>
@@ -1540,20 +1564,20 @@ html.reading,html.reading body{overflow:hidden}
   <span class="logo logo--wm hero__ghost" aria-hidden="true"></span>
   <div class="wrap hero__grid">
     <div class="hero__copy">
-      <span class="pill"><span class="pill__dot kr" aria-hidden="true">미</span>Atelier skincare inspiré de la K-Beauty, 10 places par session</span>
+      <span class="pill"><span class="pill__dot kr" aria-hidden="true">미</span>Le Rituel Cocon, 2 à 3 personnes par créneau</span>
       <h1 id="h-hero">Votre peau,<br>révélée.</h1>
-      <p class="hero__sub">L'atelier qui réunit une analyse de peau, un rituel K-Beauty et un vrai moment de partage. Vous repartez avec une routine qui vous ressemble, et enfin le mode d'emploi de votre peau.</p>
+      <p class="hero__sub">Le Rituel Cocon réunit le massage Yun du visage, une analyse de peau et un rituel de détente, pour repartir apaisée, avec une routine qui vous ressemble.</p>
       <div class="hero__cta">
-        <a class="btn btn--primary btn--big js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20ma%20place%20pour%20le%20prochain%20atelier." target="_blank" rel="noopener">
+        <a class="btn btn--primary btn--big js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20mon%20Rituel%20Cocon." target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.2 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2c0 1.2.9 2.4 1 2.5.1.2 1.7 2.6 4.2 3.7 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.4Z"/></svg>
-          Réserver ma place sur WhatsApp
+          Réserver mon Rituel Cocon sur WhatsApp
         </a>
-        <a class="link" href="#deroule">Voir le déroulé de l'atelier</a>
+        <a class="link" href="#deroule">Voir le déroulé du rituel</a>
       </div>
-      <p class="hero__micro">On vous répond en personne avec la prochaine date. Écrire ne vous engage à rien.</p>
+      <p class="hero__micro">On vous répond en personne pour fixer votre créneau. Écrire ne vous engage à rien.</p>
       <ul class="ticks">
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Soin visage de 30 minutes</li>
-        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Brunch partagé</li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Massage Yun du visage</li>
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Massage crânien</li>
       </ul>
     </div>
 
@@ -1581,20 +1605,20 @@ html.reading,html.reading body{overflow:hidden}
           </div>
         </div>
       </div>
-      <p class="routine__more"><span class="routine__more-star" aria-hidden="true"></span>Ces 4 gestes ne sont qu'un aperçu. <strong>Découvrez l'ensemble des étapes du rituel K-Beauty lors de l'atelier.</strong></p>
-      <div class="card-date"><strong>Prochaine session</strong>Date à venir, 10 places</div>
+      <p class="routine__more"><span class="routine__more-star" aria-hidden="true"></span>Ces 4 gestes ne sont qu'un aperçu. <strong>Découvrez l'ensemble des gestes lors de votre Rituel Cocon.</strong></p>
+      <div class="card-date"><strong>Mardi soir, samedi, dimanche</strong>2 à 3 personnes par créneau</div>
       <span class="routine__star" aria-hidden="true"></span>
     </div>
   </div>
 </section>
 
 <!-- FAITS -->
-<section class="facts" aria-label="L'atelier en bref">
+<section class="facts" aria-label="Le rituel en bref">
   <ul class="wrap">
-    <li><strong>Une demi-journée</strong><span>pour vous, sans rien prévoir</span></li>
-    <li><strong>10 participantes</strong><span>maximum par session</span></li>
-    <li><strong>30 minutes</strong><span>de soin individuel, rien que pour vous</span></li>
-    <li><strong>1 routine</strong><span>écrite pour votre peau, à emporter</span></li>
+    <li><strong>4 temps forts</strong><span>du massage du visage à la finale au choix</span></li>
+    <li><strong>2 à 3 personnes</strong><span>par créneau, en petit comité</span></li>
+    <li><strong>50 €</strong><span>le rituel, ou 129 € les 3</span></li>
+    <li><strong>1 routine</strong><span>adaptée à votre peau</span></li>
   </ul>
 </section>
 
@@ -1602,17 +1626,17 @@ html.reading,html.reading body{overflow:hidden}
 <section class="sec sec--ivory" id="concept" aria-labelledby="h-concept">
   <div class="wrap concept__grid">
     <div class="concept__text">
-      <h2 id="h-concept">Un atelier, pas un rendez-vous de plus</h2>
-      <p>SkinMi est né d'une conviction simple : prendre soin de sa peau ne devrait jamais être une corvée solitaire.</p>
-      <p>Le temps d'une demi-journée, nous réunissons une vraie analyse de peau, un rituel K-Beauty pensé pour votre type de peau et un moment de partage autour d'un brunch. Loin des instituts impersonnels.</p>
-      <p>Vous repartez avec bien plus qu'un soin : une routine personnalisée, une peau qui respire, et des rencontres qui comptent.</p>
+      <h2 id="h-concept">Une parenthèse, pas un rendez-vous de plus</h2>
+      <p>SkinMi est né d'une conviction simple : prendre soin de sa peau ne devrait jamais être une corvée solitaire. Le temps d'un Rituel Cocon, en petit comité de 2 à 3 personnes, nous réunissons le massage Yun, le massage éclat, une analyse de peau et une routine de soin pensée pour vous, puis un temps de détente au choix, loin des instituts impersonnels.</p>
+      <p>Un petit brunch maison est toujours préparé pour accompagner le moment.</p>
+      <p>Vous repartez avec bien plus qu'un soin : une routine adaptée, une peau apaisée et un vrai moment pour vous.</p>
     </div>
-    <div class="vs" role="table" aria-label="Le soin classique comparé à l'atelier SkinMi">
+    <div class="vs" role="table" aria-label="Le soin classique comparé au Rituel Cocon SkinMi">
       <div class="vs__row vs__row--head" role="row"><span role="columnheader">Le soin, tel qu'on le vit souvent</span><span role="columnheader">Le soin, chez SkinMi</span></div>
-      <div class="vs__row" role="row"><span role="cell">Seule en cabine, sans comprendre ce qu'on vous applique</span><span role="cell">En petit groupe, avec une professionnelle qui explique chaque geste</span></div>
+      <div class="vs__row" role="row"><span role="cell">Seule en cabine, sans comprendre ce qu'on vous applique</span><span role="cell">En petit comité de 2 à 3 personnes, avec une professionnelle qui explique chaque geste</span></div>
       <div class="vs__row" role="row"><span role="cell">Des produits choisis au hasard d'une publicité</span><span role="cell">Des produits choisis d'après l'analyse de votre peau</span></div>
-      <div class="vs__row" role="row"><span role="cell">Des conseils oubliés en passant la porte</span><span role="cell">Une fiche routine à garder dans votre salle de bain</span></div>
-      <div class="vs__row" role="row"><span role="cell">Un moment vite passé, vite oublié</span><span role="cell">Une demi-journée pour vous, brunch compris</span></div>
+      <div class="vs__row" role="row"><span role="cell">Des conseils oubliés en passant la porte</span><span role="cell">Une routine adaptée à votre peau, à refaire chez vous</span></div>
+      <div class="vs__row" role="row"><span role="cell">Un moment vite passé, vite oublié</span><span role="cell">Un rituel complet, avec une finale au choix</span></div>
     </div>
   </div>
 </section>
@@ -1622,8 +1646,8 @@ html.reading,html.reading body{overflow:hidden}
   <div class="wrap">
     <div class="flow__top">
       <div class="sec__head">
-        <h2 id="h-flow">Une demi-journée, quatre temps forts</h2>
-        <p class="lede">De l'accueil à la sélection de vos produits, chaque moment a été pensé pour allier expertise et détente. Vous n'avez qu'à venir.</p>
+        <h2 id="h-flow">Un rituel, quatre temps forts</h2>
+        <p class="lede">Chaque moment a été pensé pour allier expertise et détente.</p>
       </div>
       <figure class="flow__img scan" id="scan"><img src="img/diagnostic-peau.webp" width="768" height="960" loading="lazy" decoding="async" alt="Visage analysé lors de l'analyse de peau SkinMi : éclat, hydratation, barrière cutanée, texture, pores et sensibilité"><i class="scan__bar" aria-hidden="true"></i><svg class="scan__svg" viewBox="0 0 768 960" preserveAspectRatio="none" aria-hidden="true"><path d="M370 93 V48 H60" pathLength="1" style="--k:0"/><path d="M535 263 H735" pathLength="1" style="--k:1"/><path d="M552 352 L598 405 H735" pathLength="1" style="--k:2"/><path d="M250 430 H60" pathLength="1" style="--k:3"/><path d="M598 480 H735" pathLength="1" style="--k:4"/><path d="M459 628 L510 683 H735" pathLength="1" style="--k:5"/><circle cx="370" cy="93" r="5" style="--k:0"/><circle cx="535" cy="263" r="5" style="--k:1"/><circle cx="552" cy="352" r="5" style="--k:2"/><circle cx="250" cy="430" r="5" style="--k:3"/><circle cx="410" cy="333" r="5" style="--k:4"/><circle cx="459" cy="628" r="5" style="--k:5"/></svg><div class="scan__lbls" aria-hidden="true"><span class="scan__lbl scan__lbl--l" style="--k:0;left:7.8%;top:4.6%">Éclat du teint</span><span class="scan__lbl scan__lbl--r" style="--k:1;right:4.3%;top:27.0%">Hydratation</span><span class="scan__lbl scan__lbl--r" style="--k:2;right:4.3%;top:41.8%">Barrière cutanée</span><span class="scan__lbl scan__lbl--l" style="--k:3;left:7.8%;top:44.4%">Texture</span><span class="scan__lbl scan__lbl--r" style="--k:4;right:4.3%;top:49.6%">Pores</span><span class="scan__lbl scan__lbl--r" style="--k:5;right:4.3%;top:70.7%">Sensibilité</span></div></figure>
     </div>
@@ -1632,10 +1656,10 @@ html.reading,html.reading body{overflow:hidden}
       <li class="step">
         <div class="step__node"><span class="step__num">1</span></div>
         <div class="step__card">
-          <span class="step__ico" aria-hidden="true"><svg viewBox="0 0 44 44"><path pathLength="1" d="M10 20h20v6a9 9 0 0 1-9 9h-2a9 9 0 0 1-9-9z"/><path pathLength="1" d="M30 22h3a4 4 0 0 1 0 8h-3"/><path pathLength="1" d="M7 39h28"/><path pathLength="1" d="M16 7c-2 3 2 5 0 8M23 7c-2 3 2 5 0 8"/></svg></span>
+          <span class="step__ico" aria-hidden="true"><svg viewBox="0 0 44 44"><path pathLength="1" d="M22 5c8 0 13 7 13 16s-5 18-13 18S9 30 9 21 14 5 22 5z"/><path pathLength="1" d="M15 20q2.5 2 5 0M24 20q2.5 2 5 0"/><path pathLength="1" d="M18 29q4 3 8 0"/></svg></span>
           <small class="step__k">Temps 1</small>
-          <h3>Accueil &amp; brunch</h3>
-          <p>On se retrouve autour d'un moment convivial avant de commencer. Les présentations se font naturellement, à table.</p>
+          <h3>Massage Yun, le massage éclat</h3>
+          <p>Un massage relaxant du visage pour relâcher la journée dès les premières minutes.</p>
         </div>
       </li>
       <li class="step">
@@ -1643,33 +1667,32 @@ html.reading,html.reading body{overflow:hidden}
         <div class="step__card">
           <span class="step__ico" aria-hidden="true"><svg viewBox="0 0 44 44"><path pathLength="1" d="M19 7a12 12 0 1 0 0.01 0z"/><path pathLength="1" d="M28 28l9 9"/><path pathLength="1" d="M19 13.5v11M13.5 19h11"/></svg></span>
           <small class="step__k">Temps 2</small>
-          <h3>Analyse de peau collective</h3>
-          <p>On apprend à lire sa peau : son type, ses besoins, ce qui l'apaise et ce qui la fatigue. La base avant tout soin.</p>
+          <h3>Analyse de peau et routine</h3>
+          <p>Comprendre votre peau et recevoir une routine de soin du visage adaptée.</p>
         </div>
       </li>
       <li class="step">
         <div class="step__node"><span class="step__num">3</span></div>
         <div class="step__card">
-          <span class="step__ico" aria-hidden="true"><svg viewBox="0 0 44 44"><path pathLength="1" d="M22 5c8 0 13 7 13 16s-5 18-13 18S9 30 9 21 14 5 22 5z"/><path pathLength="1" d="M15 20q2.5 2 5 0M24 20q2.5 2 5 0"/><path pathLength="1" d="M18 29q4 3 8 0"/></svg></span>
+          <span class="step__ico" aria-hidden="true"><svg viewBox="0 0 44 44"><path pathLength="1" d="M10 24a12 12 0 0 1 24 0"/><path pathLength="1" d="M13 24v6a9 9 0 0 0 18 0v-6"/><path pathLength="1" d="M15 9q2-4 6-2M22 6q4-2 6 2M29 9q4 0 4 4"/></svg></span>
           <small class="step__k">Temps 3</small>
-          <h3>Soins individuels</h3>
-          <p>Rien que pour vous, en petit groupe. Le rituel K-Beauty adapté à ce que l'analyse de votre peau a révélé.</p>
-          <span class="step__chip">30 minutes de soin</span>
+          <h3>Massage crânien</h3>
+          <p>Pour apaiser les tensions.</p>
         </div>
       </li>
       <li class="step">
         <div class="step__node"><span class="step__num">4</span></div>
         <div class="step__card">
-          <span class="step__ico" aria-hidden="true"><svg viewBox="0 0 44 44"><path pathLength="1" d="M14 15h9v23h-9z"/><path pathLength="1" d="M16 8h5v7h-5z"/><path pathLength="1" d="M27 26h11v12H27z"/><path pathLength="1" d="M26 22h13v4H26z"/></svg></span>
+          <span class="step__ico" aria-hidden="true"><svg viewBox="0 0 44 44"><path pathLength="1" d="M22 38s-13-7.5-13-17a7 7 0 0 1 13-3.6A7 7 0 0 1 35 21c0 9.5-13 17-13 17z"/><path pathLength="1" d="M22 17v13M16 24h12"/></svg></span>
           <small class="step__k">Temps 4</small>
-          <h3>Vos produits &amp; clôture</h3>
-          <p>Présentation de votre sélection personnalisée, à emporter avec votre fiche routine. Vous savez exactement quoi faire demain matin.</p>
+          <h3>Finale au choix</h3>
+          <p>Soin énergétique Reiki, ou relâchement des tensions du dos.</p>
         </div>
       </li>
     </ol>
     <div class="flow__foot">
-      <p>Les sessions se remplissent par petits groupes de 10. Écrivez-nous pour connaître la prochaine date.</p>
-      <a class="btn btn--light js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20ma%20place%20pour%20le%20prochain%20atelier." target="_blank" rel="noopener">Réserver ma place sur WhatsApp</a>
+      <p class="flow__yun">Massage Yun : inspiré d'un mot coréen qui évoque le lustre, l'éclat d'une peau douce.</p>
+      <a class="btn btn--light js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20mon%20Rituel%20Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon sur WhatsApp</a>
     </div>
   </div>
 </section>
@@ -1682,7 +1705,7 @@ html.reading,html.reading body{overflow:hidden}
       <p class="lede">Sans analyse de peau, on paie pour tester au hasard. Et la peau, elle, ne change pas.</p>
     </div>
     <div class="folds folds--3"><details class="fold" name="cout"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.5 8h13l-1.2 12H6.7z"/><path d="M9 8a3 3 0 0 1 6 0"/><path d="M10 13l4 4M14 13l-4 4"/></svg></span><span class="fold__t">Des produits achetés au hasard</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Le sérum vu sur TikTok, la crème conseillée par une amie. Ils finissent au fond du tiroir.</p></div></details><details class="fold" name="cout"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h11v8H9l-3.5 3v-3H4z"/><path d="M18 9h2v8h-1.5v3L15 17h-4"/></svg></span><span class="fold__t">Des heures de conseils contradictoires</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Dix vidéos, dix routines différentes. Impossible de savoir laquelle est faite pour vous.</p></div></details><details class="fold" name="cout"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M10 13.5l4 4M14 13.5l-4 4"/></svg></span><span class="fold__t">Une routine abandonnée en deux semaines</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Trop d'étapes, aucun résultat visible : on laisse tomber, et on recommence plus tard.</p></div></details></div>
-    <div class="cost__out"><p>L'atelier SkinMi remplace tout ça par une méthode, en une demi-journée.</p><a class="btn btn--light" href="#inclus">Voir ce que vous emportez</a></div>
+    <div class="cost__out"><p>Le Rituel Cocon remplace tout ça par une routine adaptée à votre peau.</p><a class="btn btn--light" href="#inclus">Voir ce que vous emportez</a></div>
   </div>
 </section>
 
@@ -1691,27 +1714,25 @@ html.reading,html.reading body{overflow:hidden}
   <div class="wrap">
     <div class="incl__top">
       <div class="sec__head">
-        <h2 id="h-incl">Tout ce que vous emportez de cette demi-journée</h2>
-        <p class="lede">Chaque élément de l'atelier a de la valeur à lui seul. Réunis, ils vous donnent ce qu'un soin isolé ne donne jamais : une méthode qui vous appartient.</p>
+        <h2 id="h-incl">Tout est pensé, rien à prévoir</h2>
+        <p class="lede">Un rituel complet, du massage du visage à la finale de votre choix. Vous n'avez qu'à venir.</p>
       </div>
       <figure class="box" id="box"><div class="box__in"><img src="img/coffret-skinmi.webp" width="1024" height="1024" loading="lazy" decoding="async" alt="Coffret SkinMi rose ouvert avec soins coréens, ruban bordeaux et carte de remerciement"></div><i class="box__sheen" aria-hidden="true"></i><span class="box__spark" style="--x:68.6%;--y:16.2%;--d:1.5s" aria-hidden="true"></span><span class="box__spark box__spark--s" style="--x:76%;--y:51%;--d:2.3s" aria-hidden="true"></span><span class="box__spark box__spark--s" style="--x:85%;--y:59%;--d:3.1s" aria-hidden="true"></span><span class="box__spark box__spark--s" style="--x:46.5%;--y:45%;--d:3.8s" aria-hidden="true"></span></figure>
     </div>
     <div class="incl__grid">
-      <article class="stack" aria-label="Le contenu de l'atelier">
-        <div class="stack__head"><h3>Votre atelier SkinMi</h3><small>Une demi-journée</small></div>
+      <article class="stack" aria-label="Le contenu du Rituel Cocon">
+        <div class="stack__head"><h3>Votre Rituel Cocon</h3><small>2 à 3 personnes par créneau</small></div>
         <ol>
-          <li data-k="diagnostic"><b>Analyse de peau individuelle</b><small>pour savoir enfin ce dont votre peau a besoin</small><span class="val"></span></li>
-          <li data-k="rituel"><b>Le rituel K-Beauty, étape par étape</b><small>chaque geste expliqué et montré, pour le refaire seule chez vous</small><span class="val"></span></li>
-          <li data-k="soin"><b>Soin du visage de 30 minutes</b><small>rien que pour vous, adapté à l'analyse de votre peau</small><span class="val"></span></li>
-          <li data-k="fiche"><b>Votre fiche routine personnalisée</b><small>matin et soir, à suivre dès le lendemain</small><span class="val"></span></li>
-          <li data-k="selection"><b>Votre sélection de produits</b><small>les bons produits pour votre peau, pour ne plus acheter au hasard</small><span class="val"></span></li>
-          <li data-k="brunch"><b><span class="chip">Offert</span>Brunch partagé</b><small>le moment où l'on fait connaissance</small><span class="val"></span></li>
+          <li><b>Massage Yun, le massage éclat</b><small>massage relaxant du visage</small></li>
+          <li><b>Analyse de peau et routine de soin du visage adaptée</b><small>pour savoir enfin ce dont votre peau a besoin</small></li>
+          <li><b>Massage crânien</b><small>pour apaiser les tensions</small></li>
+          <li><b>Une finale au choix</b><small>Reiki ou relâchement des tensions du dos</small></li>
+          <li class="stack__plus"><small>En petit plus : un petit brunch maison</small></li>
         </ol>
-        <div class="stack__total" id="stackTotal" hidden><span>Valeur totale</span><s id="stackTotalVal"></s></div>
-        <div class="stack__price"><span>Votre participation</span><b id="stackPrice"></b></div>
-        <p class="stack__note" id="stackNote">Tarif communiqué sur WhatsApp avec la prochaine date.</p>
-        <a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20ma%20place%20pour%20le%20prochain%20atelier." target="_blank" rel="noopener">Réserver ma place sur WhatsApp</a>
-        <p class="stack__seats">10 places par session, pour garder la qualité du moment.</p>
+        <div class="stack__price"><span>Le rituel</span><b>50 €</b></div>
+        <p class="stack__note">Ou 129 € les 3 rituels avec le pack « Un temps pour soi ». <a href="#tarifs">Voir les tarifs</a></p>
+        <a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20mon%20Rituel%20Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon sur WhatsApp</a>
+        <p class="stack__seats">2 à 3 personnes par créneau, pour garder la douceur du moment.</p>
       </article>
 
     <article class="fiche" aria-label="Exemple de fiche routine">
@@ -1736,14 +1757,52 @@ html.reading,html.reading body{overflow:hidden}
     </div>
 
     <div class="levers" id="levers">
-      <h3 class="levers__title">La valeur de l'atelier, en 4 leviers</h3>
+      <h3 class="levers__title">La valeur du rituel, en 4 leviers</h3>
       <ul class="levers__cards">
-        <li class="lc lc--up"><div class="lc__top"><span class="lc__ic" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 15V5M5 9.5 10 4.5l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lc__tag">Augmente</span></div><b>Le résultat</b><p>Une peau lumineuse, et une routine qui vous ressemble.</p></li>
+        <li class="lc lc--up"><div class="lc__top"><span class="lc__ic" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 15V5M5 9.5 10 4.5l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lc__tag">Augmente</span></div><b>Le résultat</b><p>Une peau apaisée, et une routine qui vous ressemble.</p></li>
         <li class="lc lc--up"><div class="lc__top"><span class="lc__ic" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 15V5M5 9.5 10 4.5l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lc__tag">Augmente</span></div><b>La certitude</b><p>Une analyse de votre peau et des produits choisis pour vous.</p></li>
         <li class="lc lc--down"><div class="lc__top"><span class="lc__ic" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 5v10M5 10.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lc__tag">Diminue</span></div><b>Le délai</b><p>Vous savez quoi faire dès le lendemain matin.</p></li>
-        <li class="lc lc--down"><div class="lc__top"><span class="lc__ic" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 5v10M5 10.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lc__tag">Diminue</span></div><b>L'effort</b><p>Aucun : tout est fourni, venez comme vous êtes.</p></li>
+        <li class="lc lc--down"><div class="lc__top"><span class="lc__ic" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 5v10M5 10.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="lc__tag">Diminue</span></div><b>L'effort</b><p>Aucun : tout est prévu, venez comme vous êtes.</p></li>
       </ul>
     </div>
+  </div>
+</section>
+
+<!-- TARIFS -->
+<section class="sec sec--ivory prices" id="tarifs" aria-labelledby="h-prices">
+  <div class="wrap">
+    <div class="sec__head">
+      <h2 id="h-prices">Nos tarifs</h2>
+    </div>
+    <div class="prices__grid">
+      <article class="pcard">
+        <h3 class="pcard__k">Le Rituel Cocon</h3>
+        <p class="pcard__p">50 €</p>
+        <p class="pcard__s">à l'unité</p>
+        <ul class="pcard__l"><li>Un moment pour vous</li><li>Mardi soir, samedi ou dimanche</li><li>Sur réservation</li></ul>
+      </article>
+      <article class="pcard pcard--hi">
+        <h3 class="pcard__k">Un temps pour soi</h3>
+        <p class="pcard__p">129 €</p>
+        <p class="pcard__s">3 rituels, soit 43 € le rituel</p>
+        <ul class="pcard__l"><li>Valable 2 mois</li><li>À réserver à votre rythme</li><li>3 soins pour un prix doux</li></ul>
+      </article>
+      <article class="pcard">
+        <h3 class="pcard__k">Une amie, un cadeau</h3>
+        <p class="pcard__p">offert</p>
+        <p class="pcard__s">pour vous</p>
+        <ul class="pcard__l"><li>Amenez une amie</li><li>Un soin de 20 min de votre choix</li><li>Dès que votre amie prend un pack</li></ul>
+      </article>
+    </div>
+    <div class="when">
+      <h3>Quand ?</h3>
+      <ul>
+        <li><b>Le mardi soir</b>, à partir de 19h.</li>
+        <li><b>Le samedi et le dimanche</b> : l'heure se fixe ensemble, selon vos disponibilités.</li>
+      </ul>
+      <a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20mon%20Rituel%20Cocon." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.2 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2c0 1.2.9 2.4 1 2.5.1.2 1.7 2.6 4.2 3.7 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.4Z"/></svg>Réserver mon Rituel Cocon sur WhatsApp</a>
+    </div>
+    <p class="prices__legal">Soins de bien-être et de détente, sans visée médicale. Le Reiki ne remplace pas un suivi médical.</p>
   </div>
 </section>
 
@@ -1765,7 +1824,7 @@ html.reading,html.reading body{overflow:hidden}
     </div>
   </div>
   <div class="wrap why__cols">
-    <details class="fold fold--dark" name="why"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/></svg></span><span class="fold__t">Pas de promesse miracle</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Chez SkinMi, on vous donne les clés pour comprendre votre peau et agir avec les bons gestes, au bon moment. Le résultat vient de la constance.</p></div></details><details class="fold fold--dark" name="why"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10"/><path d="M3.5 6l1.3 1.3L7.5 4.8M3.5 12l1.3 1.3 2.7-2.5M3.5 18l1.3 1.3 2.7-2.5"/></svg></span><span class="fold__t">Une routine que vous tenez</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Une routine pensée pour votre peau et votre emploi du temps, écrite noir sur blanc. C'est ce qui permet de la suivre au-delà de la première semaine.</p></div></details><details class="fold fold--dark" name="why"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15.5 14.5c3 0 5.5 2 5.5 5"/></svg></span><span class="fold__t">Le soin se vit mieux à plusieurs</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Chaque atelier est aussi l'occasion de rencontrer d'autres femmes, d'échanger et de partager un moment qui sort de l'ordinaire.</p></div></details>
+    <details class="fold fold--dark" name="why"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/></svg></span><span class="fold__t">Pas de promesse miracle</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Chez SkinMi, on vous donne les clés pour comprendre votre peau et agir avec les bons gestes, au bon moment. Le résultat vient de la constance.</p></div></details><details class="fold fold--dark" name="why"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10"/><path d="M3.5 6l1.3 1.3L7.5 4.8M3.5 12l1.3 1.3 2.7-2.5M3.5 18l1.3 1.3 2.7-2.5"/></svg></span><span class="fold__t">Une routine que vous tenez</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Une routine pensée pour votre peau et votre emploi du temps, écrite noir sur blanc. C'est ce qui permet de la suivre au-delà de la première semaine.</p></div></details><details class="fold fold--dark" name="why"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15.5 14.5c3 0 5.5 2 5.5 5"/></svg></span><span class="fold__t">Le soin se vit mieux entouré</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Et parce qu'on croit que le soin de soi se vit mieux entouré, chaque Rituel Cocon se déroule en petit comité, dans une ambiance calme, pour vous laisser le temps de souffler.</p></div></details>
   </div>
 </section>
 
@@ -1777,7 +1836,7 @@ html.reading,html.reading body{overflow:hidden}
         <h2 id="h-brands">Quelle marque coréenne pour votre peau ?</h2>
         <p class="lede">Choisissez votre type de peau : on vous montre en un clic les marques les plus adaptées, d'après le guide SkinMi.</p>
       </div>
-      <figure class="brands__img"><img src="img/ambiance-produits.webp" width="942" height="1086" loading="lazy" decoding="async" alt="Soins coréens disposés sur une table d'atelier SkinMi, avec fleurs séchées et carton « Votre peau, révélée »"></figure>
+      <figure class="brands__img"><img src="img/ambiance-produits.webp" width="942" height="1086" loading="lazy" decoding="async" alt="Soins coréens disposés sur une table SkinMi, avec fleurs séchées et carton « Votre peau, révélée »"></figure>
     </div>
     <div class="brands__filters" role="group" aria-label="Votre type de peau">
       <button type="button" class="bf is-on" data-f="all">Toutes</button>
@@ -1794,7 +1853,7 @@ html.reading,html.reading body{overflow:hidden}
     <p class="brands__count" id="brandsCount" aria-live="polite"></p>
     <ul class="brands__grid" id="brandsGrid"></ul>
     <div class="brands__more"><button type="button" class="btn btn--light" id="brandsMore">Voir toutes les marques</button></div>
-    <div class="foldrow"><details class="fold"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2"/></svg></span><span class="fold__t">Un point de départ, pas un diagnostic<small>À lire avant de choisir une marque</small></span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>La tolérance dépend du produit précis, de sa formule et de l'état de votre peau. Vérifiez la liste des ingrédients, introduisez un seul nouvel actif à la fois et appliquez un SPF chaque jour. En cas d'acné sévère, de rosacée, d'eczéma, d'irritation durable ou de lésion suspecte, consultez un dermatologue.</p><p><a class="inci" href="https://inkeedecoder.com/" target="_blank" rel="noopener">Décoder une liste d'ingrédients avec INKEEDecoder <span>(nouvel onglet)</span></a></p></div></details><a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20ma%20place%20pour%20le%20prochain%20atelier." target="_blank" rel="noopener">Trouver mes produits à l'atelier</a></div>
+    <div class="foldrow"><details class="fold"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2"/></svg></span><span class="fold__t">Un point de départ, pas un diagnostic<small>À lire avant de choisir une marque</small></span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>La tolérance dépend du produit précis, de sa formule et de l'état de votre peau. Vérifiez la liste des ingrédients, introduisez un seul nouvel actif à la fois et appliquez un SPF chaque jour. En cas d'acné sévère, de rosacée, d'eczéma, d'irritation durable ou de lésion suspecte, consultez un dermatologue.</p><p><a class="inci" href="https://inkeedecoder.com/" target="_blank" rel="noopener">Décoder une liste d'ingrédients avec INKEEDecoder <span>(nouvel onglet)</span></a></p></div></details><a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20mon%20Rituel%20Cocon." target="_blank" rel="noopener">Trouver mes produits avec SkinMi</a></div>
   </div>
   <div class="bm" id="brandModal" hidden>
     <div class="bm__back" data-close></div>
@@ -1808,7 +1867,7 @@ html.reading,html.reading body{overflow:hidden}
         <dt>Produits iconiques</dt><dd id="bmProd"></dd>
         <dt>À savoir</dt><dd id="bmKnow"></dd>
       </dl>
-      <a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20ma%20place%20pour%20le%20prochain%20atelier." target="_blank" rel="noopener">Savoir si c'est fait pour ma peau</a>
+      <a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20mon%20Rituel%20Cocon." target="_blank" rel="noopener">Savoir si c'est fait pour ma peau</a>
     </div>
   </div>
 </section>
@@ -1836,7 +1895,7 @@ html.reading,html.reading body{overflow:hidden}
       <h3>Les formats qui montent</h3>
       <div class="folds folds--fmt"><details class="fold" name="fmt"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19L19 5M9 20l10-10M4 15L14 5"/></svg></span><span class="fold__t">Spicules / Reedle Shot<small>Picotement, texture, routine avancée</small></span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p class="fold__warn"><span aria-hidden="true">!</span>Pas de superposition au début avec acides ou rétinoïdes.</p></div></details><details class="fold" name="fmt"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/></svg></span><span class="fold__t">Encapsulation / liposomes<small>Stabilité, délivrance et tolérance améliorée</small></span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p class="fold__warn"><span aria-hidden="true">!</span>Ne garantit pas, à elle seule, un meilleur résultat.</p></div></details><details class="fold" name="fmt"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8.3 19.7a4.2 4.2 0 0 1-5.9-5.9l7.4-7.4a4.2 4.2 0 0 1 5.9 5.9z"/><path d="M6.1 10.1l5.9 5.9"/></svg></span><span class="fold__t">Capsules actives<small>Actif protégé jusqu'à l'application</small></span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p class="fold__warn"><span aria-hidden="true">!</span>Regarder la formule entière.</p></div></details><details class="fold" name="fmt"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c5 0 7 4 7 9s-3 9-7 9-7-4-7-9 2-9 7-9z"/><path d="M9 10.5h.01M15 10.5h.01M10 15.5q2 1.4 4 0"/></svg></span><span class="fold__t">Masques hydrogel<small>Hydratation, effet repulpé temporaire</small></span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p class="fold__warn"><span aria-hidden="true">!</span>Un complément, pas une obligation quotidienne.</p></div></details><details class="fold" name="fmt"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="9" rx="8" ry="3"/><path d="M4 9v6c0 1.7 3.6 3 8 3s8-1.3 8-3V9"/></svg></span><span class="fold__t">Toner pads<small>Format pratique d'exfoliation ou d'hydratation</small></span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p class="fold__warn"><span aria-hidden="true">!</span>Ne pas frotter, ne pas surutiliser.</p></div></details></div>
     </div>
-    <div class="foldrow"><details class="fold"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2"/></svg></span><span class="fold__t">À savoir avant d'adopter un actif<small>Une règle simple : un nouvel actif à la fois</small></span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Informations éducatives et cosmétiques, sans promesse médicale. La formule entière compte plus que la tendance : introduisez un seul nouvel actif à la fois.</p><p><a class="inci" href="https://inkeedecoder.com/" target="_blank" rel="noopener">Décoder une liste d'ingrédients avec INKEEDecoder <span>(nouvel onglet)</span></a></p></div></details><a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20ma%20place%20pour%20le%20prochain%20atelier." target="_blank" rel="noopener">Choisir mes actifs avec une pro</a></div>
+    <div class="foldrow"><details class="fold"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2"/></svg></span><span class="fold__t">À savoir avant d'adopter un actif<small>Une règle simple : un nouvel actif à la fois</small></span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Informations éducatives et cosmétiques, sans promesse médicale. La formule entière compte plus que la tendance : introduisez un seul nouvel actif à la fois.</p><p><a class="inci" href="https://inkeedecoder.com/" target="_blank" rel="noopener">Décoder une liste d'ingrédients avec INKEEDecoder <span>(nouvel onglet)</span></a></p></div></details><a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20mon%20Rituel%20Cocon." target="_blank" rel="noopener">Choisir mes actifs avec une pro</a></div>
   </div>
 </section>
 
@@ -1876,7 +1935,7 @@ html.reading,html.reading body{overflow:hidden}
       <h3>Les 6 règles d'or SkinMi</h3>
       <div class="folds folds--3"><details class="fold" name="regles"><summary><span class="fold__ic fold__ic--n" aria-hidden="true">1</span><span class="fold__t">Un nouvel actif à la fois</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Introduisez-le sur 2 semaines pour repérer une éventuelle réaction.</p></div></details><details class="fold" name="regles"><summary><span class="fold__ic fold__ic--n" aria-hidden="true">2</span><span class="fold__t">Commencer doucement</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Faible fréquence, faible concentration, puis on augmente.</p></div></details><details class="fold" name="regles"><summary><span class="fold__ic fold__ic--n" aria-hidden="true">3</span><span class="fold__t">Hydrater systématiquement</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Glycérine, acide hyaluronique, céramides ou squalane autour des actifs forts.</p></div></details><details class="fold" name="regles"><summary><span class="fold__ic fold__ic--n" aria-hidden="true">4</span><span class="fold__t">Protéger chaque matin</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Écran solaire indispensable avec rétinoïdes, vitamine C, AHA et BHA.</p></div></details><details class="fold" name="regles"><summary><span class="fold__ic fold__ic--n" aria-hidden="true">5</span><span class="fold__t">Alterner plutôt que cumuler</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Rétinol et exfoliants jamais le même soir quand on débute.</p></div></details><details class="fold" name="regles"><summary><span class="fold__ic fold__ic--n" aria-hidden="true">6</span><span class="fold__t">Écouter sa peau</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Picotements, rougeurs ou brûlure qui durent : on espace et on simplifie.</p></div></details></div>
     </div>
-    <div class="foldrow foldrow--wine"><details class="fold fold--dark"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.3a4.2 4.2 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/></svg></span><span class="fold__t">Notre parti pris<small>K-Beauty ou actifs classiques : ce qu'on en pense</small></span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>la K-Beauty excelle pour les textures, l'hydratation, l'apaisement et le plaisir d'usage. Pour les rides, les taches ou l'acné, les actifs les plus étudiés restent prioritaires. Pendant l'atelier, on vous aide à faire le tri pour votre peau.</p></div></details><a class="btn btn--light js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20ma%20place%20pour%20le%20prochain%20atelier." target="_blank" rel="noopener">Réserver ma place</a></div>
+    <div class="foldrow foldrow--wine"><details class="fold fold--dark"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.3a4.2 4.2 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/></svg></span><span class="fold__t">Notre parti pris<small>K-Beauty ou actifs classiques : ce qu'on en pense</small></span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>la K-Beauty excelle pour les textures, l'hydratation, l'apaisement et le plaisir d'usage. Pour les rides, les taches ou l'acné, les actifs les plus étudiés restent prioritaires. Pendant votre rituel, on vous aide à faire le tri pour votre peau.</p></div></details><a class="btn btn--light js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20mon%20Rituel%20Cocon." target="_blank" rel="noopener">Réserver ma place</a></div>
     <p class="kb__disc">Informations éducatives, qui ne remplacent pas l'avis d'un médecin ou d'un dermatologue. Peau réactive, maladie de peau, grossesse, allaitement ou traitement en cours : demandez conseil à un professionnel de santé.</p>
   </div>
   <div class="bm kbm" id="kbModal" hidden>
@@ -1986,7 +2045,7 @@ html.reading,html.reading body{overflow:hidden}
     <div class="journal__head">
       <div class="sec__head">
         <h2 id="h-journal">Le blog SkinMi</h2>
-        <p class="lede">Nos conseils de peau, expliqués simplement. Les articles suivent l'ordre de votre routine, étape par étape : les bons gestes, le pourquoi derrière chacun, et ce qu'on vous montre pendant l'atelier.</p>
+        <p class="lede">Nos conseils de peau, expliqués simplement. Les articles suivent l'ordre de votre routine, étape par étape : les bons gestes, le pourquoi derrière chacun, et ce qu'on vous montre pendant votre rituel.</p>
       </div>
     </div>
     <div class="jlist">
@@ -2303,7 +2362,7 @@ html.reading,html.reading body{overflow:hidden}
 
           <div class="post__cta">
             <p>Vous voulez savoir si le rétinol est fait pour votre peau, et comment l'intégrer à votre routine ?</p>
-            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur le rétinol et j'aimerais réserver ma place pour le prochain atelier." target="_blank" rel="noopener">Réserver ma place à l'atelier</a>
+            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur le rétinol et j'aimerais réserver mon Rituel Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon</a>
           </div>
         </div>
       </article>
@@ -2496,8 +2555,8 @@ html.reading,html.reading body{overflow:hidden}
           <p class="pdisc">Cet article est informatif et ne remplace pas un avis dermatologique. Rosacée, eczéma, dermatite, peau très réactive, grossesse, allaitement ou traitement dermatologique en cours : demandez conseil à un professionnel de santé.</p>
 
           <div class="post__cta">
-            <p>Vous ne savez pas quel acide choisir pour votre peau ? On en parle ensemble pendant l'atelier.</p>
-            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les acides exfoliants et j'aimerais réserver ma place pour le prochain atelier." target="_blank" rel="noopener">Réserver ma place à l'atelier</a>
+            <p>Vous ne savez pas quel acide choisir pour votre peau ? On en parle ensemble pendant votre rituel.</p>
+            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les acides exfoliants et j'aimerais réserver mon Rituel Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon</a>
           </div>
         </div>
       </article>
@@ -2675,7 +2734,7 @@ html.reading,html.reading body{overflow:hidden}
 
           <div class="post__cta">
             <p>Vous voulez savoir quels peptides conviennent à votre peau, et comment les intégrer à votre routine ?</p>
-            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les peptides et j'aimerais réserver ma place pour le prochain atelier." target="_blank" rel="noopener">Réserver ma place à l'atelier</a>
+            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les peptides et j'aimerais réserver mon Rituel Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon</a>
           </div>
         </div>
       </article>
@@ -2841,8 +2900,8 @@ html.reading,html.reading body{overflow:hidden}
           <p class="pdisc">Cet article est informatif et ne remplace pas un avis dermatologique. Cerne apparu soudainement, douloureux, avec un gonflement important, une rougeur ou une gêne visuelle : consultez un professionnel de santé.</p>
 
           <div class="post__cta">
-            <p>Vous ne savez pas quel type de cerne vous avez ? On regarde ensemble pendant l'atelier.</p>
-            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les cernes et j'aimerais réserver ma place pour le prochain atelier." target="_blank" rel="noopener">Réserver ma place à l'atelier</a>
+            <p>Vous ne savez pas quel type de cerne vous avez ? On regarde ensemble pendant votre rituel.</p>
+            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les cernes et j'aimerais réserver mon Rituel Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon</a>
           </div>
         </div>
       </article>
@@ -2997,8 +3056,8 @@ html.reading,html.reading body{overflow:hidden}
           <p class="pdisc">Cet article est informatif et ne remplace pas un avis dermatologique. Coup de soleil sévère, cloques, fièvre ou doute : consultez un professionnel de santé.</p>
 
           <div class="post__cta">
-            <p>Vous ne savez pas quel solaire choisir pour votre peau, ni comment l'intégrer à votre routine ? On en parle pendant l'atelier.</p>
-            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur la protection solaire et j'aimerais réserver ma place pour le prochain atelier." target="_blank" rel="noopener">Réserver ma place à l'atelier</a>
+            <p>Vous ne savez pas quel solaire choisir pour votre peau, ni comment l'intégrer à votre routine ? On en parle pendant votre rituel.</p>
+            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur la protection solaire et j'aimerais réserver mon Rituel Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon</a>
           </div>
         </div>
       </article>
@@ -3148,8 +3207,8 @@ html.reading,html.reading body{overflow:hidden}
           <p class="pdisc">Cet article est informatif et ne remplace pas un avis dermatologique. Problème de peau, grossesse, allaitement ou traitement médical : demandez conseil à un professionnel de santé.</p>
 
           <div class="post__cta">
-            <p>Toner, essence, sérum… Vous voulez savoir lesquels conviennent vraiment à votre peau ? On construit votre routine pendant l'atelier.</p>
-            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les toners et essences et j'aimerais réserver ma place pour le prochain atelier." target="_blank" rel="noopener">Réserver ma place à l'atelier</a>
+            <p>Toner, essence, sérum… Vous voulez savoir lesquels conviennent vraiment à votre peau ? On construit votre routine pendant votre rituel.</p>
+            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les toners et essences et j'aimerais réserver mon Rituel Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon</a>
           </div>
         </div>
       </article>
@@ -3264,8 +3323,8 @@ html.reading,html.reading body{overflow:hidden}
           <p class="pdisc">Cet article est informatif et ne remplace pas un avis dermatologique. Problème de peau, grossesse, allaitement ou traitement médical : demandez conseil à un professionnel de santé.</p>
 
           <div class="post__cta">
-            <p>Tissu, argile, crème… Vous ne savez pas quel masque convient à votre peau ? On en parle ensemble pendant l'atelier.</p>
-            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les masques et j'aimerais réserver ma place pour le prochain atelier." target="_blank" rel="noopener">Réserver ma place à l'atelier</a>
+            <p>Tissu, argile, crème… Vous ne savez pas quel masque convient à votre peau ? On en parle ensemble pendant votre rituel.</p>
+            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les masques et j'aimerais réserver mon Rituel Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon</a>
           </div>
         </div>
       </article>
@@ -3377,8 +3436,8 @@ html.reading,html.reading body{overflow:hidden}
           <p class="pdisc">Cet article est informatif et ne remplace pas un avis dermatologique. Problème de peau, grossesse, allaitement ou traitement médical : demandez conseil à un professionnel de santé.</p>
 
           <div class="post__cta">
-            <p>Pad, toner ou essence : on vous aide à choisir le geste qui convient à votre peau pendant l'atelier.</p>
-            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les toner pads et j'aimerais réserver ma place pour le prochain atelier." target="_blank" rel="noopener">Réserver ma place à l'atelier</a>
+            <p>Pad, toner ou essence : on vous aide à choisir le geste qui convient à votre peau pendant votre rituel.</p>
+            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les toner pads et j'aimerais réserver mon Rituel Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon</a>
           </div>
         </div>
       </article>
@@ -3490,8 +3549,8 @@ html.reading,html.reading body{overflow:hidden}
           <p class="pdisc">Cet article est informatif et ne remplace pas un avis dermatologique. Problème de peau, grossesse, allaitement ou traitement médical : demandez conseil à un professionnel de santé.</p>
 
           <div class="post__cta">
-            <p>Cernes, poches, ridules : on regarde ensemble ce dont votre contour des yeux a vraiment besoin, pendant l'atelier.</p>
-            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les patchs yeux et j'aimerais réserver ma place pour le prochain atelier." target="_blank" rel="noopener">Réserver ma place à l'atelier</a>
+            <p>Cernes, poches, ridules : on regarde ensemble ce dont votre contour des yeux a vraiment besoin, pendant votre rituel.</p>
+            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur les patchs yeux et j'aimerais réserver mon Rituel Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon</a>
           </div>
         </div>
       </article>
@@ -3562,8 +3621,8 @@ html.reading,html.reading body{overflow:hidden}
           <p class="pdisc">Cet article est informatif et ne remplace pas un avis dermatologique. Problème de peau, grossesse, allaitement ou traitement médical : demandez conseil à un professionnel de santé.</p>
 
           <div class="post__cta">
-            <p>Vous voulez une routine simple, pensée pour votre peau ? C'est exactement ce qu'on construit ensemble pendant l'atelier.</p>
-            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu vos 10 conseils pour une belle peau et j'aimerais réserver ma place pour le prochain atelier." target="_blank" rel="noopener">Réserver ma place à l'atelier</a>
+            <p>Vous voulez une routine simple, pensée pour votre peau ? C'est exactement ce qu'on construit ensemble pendant votre rituel.</p>
+            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu vos 10 conseils pour une belle peau et j'aimerais réserver mon Rituel Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon</a>
           </div>
         </div>
       </article>
@@ -3653,7 +3712,7 @@ html.reading,html.reading body{overflow:hidden}
 
           <div class="post__cta">
             <p>Envie d'apprendre les bons gestes, sur votre peau, avec une professionnelle ?</p>
-            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur le nettoyage et j'aimerais réserver ma place pour le prochain atelier." target="_blank" rel="noopener">Réserver ma place à l'atelier</a>
+            <a class="btn btn--primary js-wa" href="https://wa.me/33759728122" data-msg="Bonjour SkinMi ! J'ai lu votre article sur le nettoyage et j'aimerais réserver mon Rituel Cocon." target="_blank" rel="noopener">Réserver mon Rituel Cocon</a>
           </div>
         </div>
       </article>
@@ -3664,13 +3723,13 @@ html.reading,html.reading body{overflow:hidden}
 <section class="sec" id="equipe" aria-labelledby="h-team">
   <div class="wrap">
     <div class="sec__head">
-      <h2 id="h-team">Les visages derrière votre atelier</h2>
+      <h2 id="h-team">Les visages derrière votre rituel</h2>
       <p class="lede">Une équipe à taille humaine, réunie autour d'une même exigence : votre peau mérite un vrai savoir-faire.</p>
     </div>
     <div class="team team--2">
       <article class="member">
         <div class="member__ph"><span class="logo logo--wm" aria-hidden="true"></span><small>Portrait à venir</small></div>
-        <div><h3>Mazale</h3><p class="member__role">Notre hôtesse</p><p>Passionnée de skincare, Mazale est aussi notre hôtesse : elle vous accueille avec sa bienveillance et son sourire, autour d'un brunch et d'un soin de la peau.</p></div>
+        <div><h3>Mazale</h3><p class="member__role">Notre hôtesse</p><p>Passionnée de skincare, Mazale est aussi notre hôtesse : elle vous accueille avec sa bienveillance et son sourire, le temps de votre rituel.</p></div>
       </article>
       <article class="member">
         <div class="member__ph"><span class="logo logo--wm" aria-hidden="true"></span><small>Portrait à venir</small></div>
@@ -3684,17 +3743,17 @@ html.reading,html.reading body{overflow:hidden}
 <section class="sec" style="padding-top:0" aria-labelledby="h-gal">
   <div class="wrap">
     <div class="sec__head">
-      <h2 id="h-gal">L'atelier en images</h2>
-      <p class="lede">Notre premier atelier, en vrai : la table du brunch, le thé, les douceurs… et l'espace où l'on prend soin de vous.</p>
+      <h2 id="h-gal">Le rituel en images</h2>
+      <p class="lede">Un lieu chaleureux, une ambiance détendue : voici à quoi ressemble un moment Skinmi.</p>
     </div>
     <div class="gal">
       <figure><button type="button" class="gal__btn" data-i="0" aria-label="Agrandir : le brunch partagé"><img src="img/atelier-brunch.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Table du brunch SkinMi : nappe bleu nuit, chemin de table framboise, gâteaux, fruits frais, sorbets et fleurs roses"></button><figcaption>Le brunch partagé</figcaption></figure>
-      <figure><button type="button" class="gal__btn" data-i="1" aria-label="Agrandir : la table dressée"><img src="img/atelier-table.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="Vue de la table de l'atelier avec gâteau, plateau de fruits, citrons givrés et bouquet de roses"></button><figcaption>La table dressée</figcaption></figure>
+      <figure><button type="button" class="gal__btn" data-i="1" aria-label="Agrandir : la table dressée"><img src="img/atelier-table.webp" width="1200" height="1600" loading="lazy" decoding="async" alt="Vue de la table SkinMi avec gâteau, plateau de fruits, citrons givrés et bouquet de roses"></button><figcaption>La table dressée</figcaption></figure>
       <figure><button type="button" class="gal__btn" data-i="2" aria-label="Agrandir : l'espace soin"><img src="img/atelier-espace-soin.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Espace soin SkinMi aux murs rose poudré, table de soin avec plaid et coussin"></button><figcaption>L'espace soin</figcaption></figure>
       <figure><button type="button" class="gal__btn" data-i="3" aria-label="Agrandir : thé et douceurs"><img src="img/atelier-douceurs.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Tasses à thé en porcelaine, tarte aux framboises, fondants au chocolat et macarons"></button><figcaption>Thé et douceurs</figcaption></figure>
     </div>
   </div>
-  <div class="glb" id="galLb" hidden role="dialog" aria-modal="true" aria-label="Photo de l'atelier">
+  <div class="glb" id="galLb" hidden role="dialog" aria-modal="true" aria-label="Photo du rituel">
     <button type="button" class="glb__x" aria-label="Fermer">×</button>
     <button type="button" class="glb__nav glb__nav--p" aria-label="Photo précédente">‹</button>
     <figure><img src="img/atelier-brunch.webp" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure>
@@ -3708,15 +3767,16 @@ html.reading,html.reading body{overflow:hidden}
     <div class="faq__aside">
       <h2 id="h-faq">Vos questions avant de réserver</h2>
       <p class="lede">Une autre question ? Posez-la directement sur WhatsApp, on vous répond en personne.</p>
-      <div><a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27ai%20une%20question%20sur%20l%27atelier." data-msg="Bonjour SkinMi ! J'ai une question sur l'atelier." target="_blank" rel="noopener">Poser ma question</a></div>
+      <div><a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27ai%20une%20question%20sur%20le%20Rituel%20Cocon." data-msg="Bonjour SkinMi ! J'ai une question sur le Rituel Cocon." target="_blank" rel="noopener">Poser ma question</a></div>
     </div>
     <div class="faq">
-      <details open><summary>Je n'y connais rien en skincare, est-ce pour moi ?<i aria-hidden="true"></i></summary><p>C'est justement pour vous. L'analyse de peau part de zéro : on vous explique votre peau avec des mots simples, puis on vous montre les gestes. Vous repartez avec une fiche claire, étape par étape.</p></details>
-      <details><summary>Je viens seule, est-ce que je vais me sentir à l'aise ?<i aria-hidden="true"></i></summary><p>Oui. Le brunch ouvre l'atelier pour que chacune fasse connaissance tranquillement, et le groupe ne dépasse jamais 10 participantes.</p></details>
+      <details open><summary>Je n'y connais rien en skincare, est-ce pour moi ?<i aria-hidden="true"></i></summary><p>C'est justement pour vous. L'analyse de peau part de zéro : on vous explique votre peau avec des mots simples, puis on vous montre les gestes. Vous repartez avec une routine claire, étape par étape.</p></details>
+      <details><summary>Je viens seule, est-ce que je vais me sentir à l'aise ?<i aria-hidden="true"></i></summary><p>Oui. Le Rituel Cocon se vit en petit comité, 2 à 3 personnes par créneau, dans une ambiance calme : vous prenez le temps de souffler.</p></details>
       <details><summary>J'ai la peau sensible ou à imperfections.<i aria-hidden="true"></i></summary><p>Dites-le-nous en réservant. Votre soin et vos produits sont choisis après l'analyse de votre peau, en fonction de ce que votre peau tolère et de ce dont elle a besoin.</p></details>
-      <details><summary>Dois-je apporter quelque chose ?<i aria-hidden="true"></i></summary><p>Non, tout est prévu sur place : l'analyse de peau, le soin, le brunch et votre fiche routine.</p></details>
-      <details><summary>Les soins SkinMi sont-ils médicaux ?<i aria-hidden="true"></i></summary><p>Non. Les ateliers SkinMi proposent des soins de bien-être et de détente, ne relevant ni du domaine médical ni paramédical. Ils ne remplacent pas l'avis d'un médecin ou d'un dermatologue : en cas de problème de peau, consultez un professionnel de santé.</p></details>
-      <details><summary>Comment se passe la réservation ?<i aria-hidden="true"></i></summary><p>Vous nous écrivez sur WhatsApp. On vous répond avec la prochaine date, le lieu et le tarif. Votre place est confirmée ensemble, par message.</p></details>
+      <details><summary>Dois-je apporter quelque chose ?<i aria-hidden="true"></i></summary><p>Non, tout est prévu sur place : l'analyse de peau, les soins et votre routine.</p></details>
+      <details><summary>Les soins SkinMi sont-ils médicaux ?<i aria-hidden="true"></i></summary><p>Non. Soins de bien-être et de détente, sans visée médicale. Le Reiki ne remplace pas un suivi médical. En cas de problème de peau, consultez un professionnel de santé.</p></details>
+      <details><summary>Comment se passe la réservation ?<i aria-hidden="true"></i></summary><p>Vous nous écrivez sur WhatsApp et on fixe ensemble votre créneau : le mardi soir à partir de 19h, ou le samedi et le dimanche à l'heure qui vous convient, selon les places disponibles. Votre place est confirmée par message.</p></details>
+      <details><summary>Comment fonctionne le pack « Un temps pour soi » ?<i aria-hidden="true"></i></summary><p>3 rituels pour 129 €, soit 43 € le rituel. Le pack est valable 2 mois et vous réservez vos rituels à votre rythme. Et si une amie prend un pack grâce à vous, un soin de 20 min de votre choix vous est offert.</p></details>
     </div>
   </div>
 </section>
@@ -3727,62 +3787,46 @@ html.reading,html.reading body{overflow:hidden}
   <div class="wrap final__in">
     <figure class="final__img"><img src="img/routine-5-glow.webp" alt="Un visage à la peau lumineuse" loading="lazy" width="900" height="1600"></figure>
     <h2 id="h-final">Prête à révéler votre peau ?</h2>
-    <p class="lede">Places limitées à 10 participantes par session, pour garder la qualité et la convivialité du moment. Écrivez-nous pour connaître la prochaine date.</p>
-    <div class="seats" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    <small>10 places par session</small>
-    <a class="btn btn--light btn--big js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20ma%20place%20pour%20le%20prochain%20atelier." target="_blank" rel="noopener">
+    <p class="lede">Choisissez votre jour : le mardi soir, le samedi ou le dimanche. Nous prenons 2 à 3 personnes par créneau pour garder la douceur du moment, et nous fixons l'heure ensemble selon vos disponibilités. Écrivez-nous sur WhatsApp pour réserver.</p>
+    <div class="seats" aria-hidden="true"><i></i><i></i><i></i></div>
+    <small>2 à 3 personnes par créneau</small>
+    <a class="btn btn--light btn--big js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20mon%20Rituel%20Cocon." target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true" style="color:var(--wa)"><path fill="currentColor" d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.2 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2c0 1.2.9 2.4 1 2.5.1.2 1.7 2.6 4.2 3.7 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.4Z"/></svg>
-      Réserver ma place sur WhatsApp
+      Réserver mon Rituel Cocon sur WhatsApp
     </a>
-    <p style="font-size:.95rem;color:rgba(245,237,225,.75)">Prochaine session : date à venir</p>
   </div>
   <div class="final__wmbox"><span class="logo logo--lockup final__wm" aria-hidden="true"></span></div>
 </section>
 <footer class="foot">
   <div class="wrap foot__in">
     <div>
-      <a href="mailto:atelierskinmi@gmail.com?subject=Atelier%20SkinMi">atelierskinmi@gmail.com</a>
+      <a href="mailto:atelierskinmi@gmail.com?subject=Rituel%20Cocon%20SkinMi">atelierskinmi@gmail.com</a>
       <a href="https://www.instagram.com/skinmi/" target="_blank" rel="noopener">@skinmi sur Instagram</a>
       <a href="#blog">Le blog SkinMi</a>
     </div>
-    <div><span>SkinMi, ateliers skincare inspirés de la K-Beauty</span></div>
-    <p class="foot__legal">Les ateliers SkinMi proposent des soins de bien-être et de détente, ne relevant ni du domaine médical ni paramédical.</p>
+    <div><span>SkinMi, le Rituel Cocon inspiré de la K-Beauty</span></div>
+    <p class="foot__legal">Soins de bien-être et de détente, sans visée médicale. Le Reiki ne remplace pas un suivi médical.</p>
   </div>
 </footer>
 
 <div class="mbar" id="mbar">
-  <a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20ma%20place%20pour%20le%20prochain%20atelier." target="_blank" rel="noopener">
+  <a class="btn btn--primary js-wa" href="https://wa.me/33759728122?text=Bonjour%20SkinMi%20!%20J%27aimerais%20r%C3%A9server%20mon%20Rituel%20Cocon." target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.2 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2c0 1.2.9 2.4 1 2.5.1.2 1.7 2.6 4.2 3.7 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.4Z"/></svg>
-    Réserver ma place sur WhatsApp
+    Réserver mon Rituel Cocon
   </a>
 </div>
 
 <script>
 /* ===== À personnaliser : votre numéro WhatsApp, format international sans + ni espaces ===== */
 const WHATSAPP = "33759728122";
-const MSG = "Bonjour SkinMi ! J'aimerais réserver ma place pour le prochain atelier.";
+const MSG = "Bonjour SkinMi ! J'aimerais réserver mon Rituel Cocon.";
 
 document.querySelectorAll(".js-wa").forEach(a=>{
   a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(a.dataset.msg || MSG);
 });
 
 
-/* ===== L'offre : à compléter avec vos vrais chiffres (en euros). Laissez null pour masquer. ===== */
-const OFFRE = {
-  prix: null,          // votre tarif, ex. 120
-  valeurs: { diagnostic: null, rituel: null, soin: null, fiche: null, selection: null, brunch: null }
-};
-(function(){
-  const fmt=n=>n.toLocaleString("fr-FR")+" €";
-  let total=0, n=0;
-  document.querySelectorAll(".stack li[data-k]").forEach(li=>{
-    const v=OFFRE.valeurs[li.dataset.k];
-    if(typeof v==="number"){ li.querySelector(".val").textContent="Valeur "+fmt(v); total+=v; n++; }
-  });
-  if(n){ document.getElementById("stackTotal").hidden=false; document.getElementById("stackTotalVal").textContent=fmt(total); }
-  if(typeof OFFRE.prix==="number"){ document.getElementById("stackPrice").textContent=fmt(OFFRE.prix); document.getElementById("stackNote").hidden=true; }
-  else { document.querySelector(".stack__price").hidden=true; }
-})();
+
 
 /* Menu mobile déroulant */
 (function(){
