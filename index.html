@@ -1515,6 +1515,21 @@ html.reading,html.reading body{overflow:hidden}
 .stack__plus small{font-style:italic}
 .flow__yun{font-style:italic}
 @media (max-width:900px){.prices__grid{grid-template-columns:minmax(0,1fr);max-width:480px;margin-inline:auto}.pcard--hi{transform:none}.when{grid-template-columns:minmax(0,1fr)}.when .btn{justify-self:start}}
+/* Pourquoi, version simple */
+.why2{background:var(--wine-deep);color:var(--ivory);padding-block:clamp(64px,9vw,120px)}
+.why2__in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.why2__kr{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.why2__kr .kr{font-size:clamp(2.6rem,5vw,3.8rem);line-height:1;color:var(--powder)}
+.why2__kr small{font-size:1rem;color:rgba(245,237,225,.75)}
+.why2 h2{color:var(--ivory);font-size:clamp(2rem,3.8vw,3.2rem);line-height:1.08}
+.why2__sub{margin-top:16px;font-size:clamp(1.05rem,1.4vw,1.2rem);color:rgba(245,237,225,.8);max-width:38ch}
+.why2__list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.why2__list li{display:flex;gap:16px;align-items:flex-start;padding:20px 22px;border-radius:var(--r-tile);background:rgba(245,237,225,.06);border:1px solid rgba(240,211,216,.16)}
+.why2__ic{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(240,211,216,.14);color:var(--powder)}
+.why2__ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.why2__list h3{font-size:1.15rem;color:var(--powder);margin-bottom:4px}
+.why2__list p{font-size:.98rem;color:rgba(245,237,225,.82)}
+@media (max-width:860px){.why2__in{grid-template-columns:minmax(0,1fr)}}
 .foot__legal{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px solid rgba(245,237,225,.14);font-size:.82rem;color:rgba(245,237,225,.72)}
 @media (max-width:860px){.team--2{grid-template-columns:1fr;max-width:460px}}
 </style>
@@ -1807,24 +1822,18 @@ html.reading,html.reading body{overflow:hidden}
 </section>
 
 <!-- POURQUOI -->
-<section class="why" id="pourquoi" aria-labelledby="h-why">
-  <div class="why__pin">
-    <div class="why__stage">
-      
-      <div class="why__drop" id="whyDrop" aria-hidden="true"><span></span></div>
-      <div class="why__dew" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <h2 id="h-why" class="why__lines">
-        <span class="why__line">Une belle peau ne se construit pas en un jour.</span>
-        <span class="why__line">Elle se construit avec régularité,</span>
-        <span class="why__line">avec justesse,</span>
-        <span class="why__line">et jamais dans la précipitation.</span>
-        <span class="why__line why__final"><span class="kr" lang="ko">꾸준히</span><small>« avec constance », le mot qui résume la K-Beauty</small></span>
-      </h2>
-      <div class="why__ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<section class="why2" id="pourquoi" aria-labelledby="h-why">
+  <div class="wrap why2__in">
+    <div class="why2__head">
+      <p class="why2__kr"><span class="kr" lang="ko">꾸준히</span><small>« avec constance »</small></p>
+      <h2 id="h-why">Une belle peau ne se construit pas en un jour.</h2>
+      <p class="why2__sub">Elle se construit avec régularité, avec justesse, et sans précipitation.</p>
     </div>
-  </div>
-  <div class="wrap why__cols">
-    <details class="fold fold--dark" name="why"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/></svg></span><span class="fold__t">Pas de promesse miracle</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Chez SkinMi, on vous donne les clés pour comprendre votre peau et agir avec les bons gestes, au bon moment. Le résultat vient de la constance.</p></div></details><details class="fold fold--dark" name="why"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10"/><path d="M3.5 6l1.3 1.3L7.5 4.8M3.5 12l1.3 1.3 2.7-2.5M3.5 18l1.3 1.3 2.7-2.5"/></svg></span><span class="fold__t">Une routine que vous tenez</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Une routine pensée pour votre peau et votre emploi du temps, écrite noir sur blanc. C'est ce qui permet de la suivre au-delà de la première semaine.</p></div></details><details class="fold fold--dark" name="why"><summary><span class="fold__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15.5 14.5c3 0 5.5 2 5.5 5"/></svg></span><span class="fold__t">Le soin se vit mieux entouré</span><i class="fold__pm" aria-hidden="true"></i></summary><div class="fold__b"><p>Et parce qu'on croit que le soin de soi se vit mieux entouré, chaque Rituel Cocon se déroule en petit comité, dans une ambiance calme, pour vous laisser le temps de souffler.</p></div></details>
+    <ul class="why2__list">
+      <li><span class="why2__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v3M21 12v2"/></svg></span><div><h3>Pas de promesse miracle</h3><p>Les bons gestes, au bon moment. Le résultat vient de la constance.</p></div></li>
+      <li><span class="why2__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10"/><path d="M3.5 6l1.3 1.3L7.5 4.8M3.5 12l1.3 1.3 2.7-2.5M3.5 18l1.3 1.3 2.7-2.5"/></svg></span><div><h3>Une routine que vous tenez</h3><p>Pensée pour votre peau et pour votre emploi du temps.</p></div></li>
+      <li><span class="why2__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15.5 14.5c3 0 5.5 2 5.5 5"/></svg></span><div><h3>Le soin se vit mieux entouré</h3><p>En petit comité, dans une ambiance calme, pour vous laisser le temps de souffler.</p></div></li>
+    </ul>
   </div>
 </section>
 
@@ -3875,46 +3884,7 @@ addEventListener("scroll",onScroll,{passive:true}); onScroll();
 })();
 
 
-/* Pourquoi : scène épinglée, lignes en fondu-flou, fond qui passe du rose au bordeaux */
-(function(){
-  const sec=document.getElementById("pourquoi"); if(!sec) return;
-  if(matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  sec.classList.add("pin");
-  const pin=sec.querySelector(".why__pin"), stage=sec.querySelector(".why__stage");
-  const lines=[...sec.querySelectorAll(".why__line")], ticks=[...sec.querySelectorAll(".why__ticks i")];
-  sec.querySelectorAll(".why__dew i").forEach((d,i)=>{d.style.left=(8+i*11.5)+"%";d.style.setProperty("--s",(5+(i*7)%9)+"px");d.style.setProperty("--t",(8+(i*3)%6)+"s");d.style.setProperty("--d",(-i*1.3)+"s")});
-  const h2=sec.querySelector(".why__lines"); h2.setAttribute("aria-label",lines.map(l=>l.textContent.trim().replace(/\s+/g," ")).join(" "));
-  function letters(el,sp,start){
-    const txt=el.textContent; el.textContent=""; el.setAttribute("aria-hidden","true"); let i=0;
-    txt.split(/(\s+)/).forEach(part=>{
-      if(!part) return;
-      if(/^\s+$/.test(part)){el.appendChild(document.createTextNode(" ")); i++; return}
-      const w=document.createElement("span"); w.className="w";
-      [...part].forEach(ch=>{const c=document.createElement("span"); c.className="c"; c.textContent=ch; c.style.setProperty("--i",start+i++); if(sp) c.style.setProperty("--sp",sp); w.appendChild(c)});
-      el.appendChild(w);
-    });
-    return start+i;
-  }
-  lines.forEach(l=>{
-    if(l.classList.contains("why__final")){
-      const kr=l.querySelector(".kr"), sm=l.querySelector("small");
-      letters(kr,"220ms",0); letters(sm,"14ms",0); sm.style.setProperty("--d0",".95s");
-    } else { const n=letters(l,null,0); l.style.setProperty("--end",(n*28+220+500)+"ms"); }
-  });
-  const N=lines.length, drop=document.getElementById("whyDrop"); let step=-1, tick=false;
-  function upd(){
-    tick=false;
-    const r=pin.getBoundingClientRect(), total=r.height-innerHeight;
-    const p=Math.max(0,Math.min(.9999,-r.top/total));
-    const s=r.top>innerHeight*.35?-1:Math.floor(p*N); if(s===step) return; step=s;
-    lines.forEach((l,i)=>{l.classList.toggle("is-cur",i===s);l.classList.toggle("is-past",i<s)});
-    ticks.forEach((t,i)=>t.classList.toggle("on",i===s));
-    stage.classList.toggle("is-dark",s>=1);
-    if(r.top<innerHeight*.5&&r.bottom>innerHeight*.5){drop.classList.remove("go");void drop.offsetWidth;drop.classList.add("go")}
-  }
-  addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
-  addEventListener("resize",upd); upd();
-})();
+
 
 
 /* Les 4 leviers : les lignes glissent l'une après l'autre */
