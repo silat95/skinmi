@@ -1550,6 +1550,54 @@ html.reading,html.reading body{overflow:hidden}
 .path__step:not(:last-child)::after{top:auto;bottom:-22px;left:50%;right:auto;width:2px;height:18px}
 .path__step:not(:last-child)::before{top:auto;bottom:-26px;left:calc(50% - 5px);right:auto;border:6px solid transparent;border-top:8px solid #7A2839;border-bottom:0;transform:none}
 .prices__t{text-align:center}}
+/* Parcours en 3 étapes */
+.jr{--gap:clamp(16px,2.4vw,32px);list-style:none;margin:0;padding:0;position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 var(--gap);align-items:stretch}
+.jr__track{position:absolute;top:24px;left:calc((100% - 2 * var(--gap)) / 6);right:calc((100% - 2 * var(--gap)) / 6);height:3px;border-radius:3px;background:rgba(122,40,57,.15);overflow:hidden}
+.jr__fill{position:absolute;inset:0;background:linear-gradient(90deg,#F0D3D8,#7A2839);transform-origin:left;transform:scaleX(1)}
+.jr__st{display:flex;flex-direction:column;align-items:center;gap:18px}
+.jr__node{position:relative;z-index:1;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:#fff;border:2px solid #7A2839;color:#7A2839;font-weight:600;font-size:1.1rem}
+.jr__st--hi .jr__node{background:#7A2839;color:var(--ivory)}
+.jr__card{width:100%;flex:1;display:flex;flex-direction:column;gap:6px;padding:clamp(22px,2.6vw,30px);border-radius:var(--r-tile);background:#fff;border:1px solid rgba(122,40,57,.14);box-shadow:0 20px 44px -34px rgba(76,19,34,.5)}
+.jr__st--hi .jr__card{background:#7A2839;border-color:#7A2839;color:var(--ivory);box-shadow:0 26px 50px -26px rgba(76,19,34,.7)}
+.jr__k{font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.jr__card h3{color:#7A2839;font-size:clamp(1.35rem,2vw,1.6rem)}
+.jr__what{font-size:.96rem;color:var(--muted)}
+.jr__price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:10px 0 4px;padding:12px 0;border-block:1px dashed rgba(122,40,57,.25)}
+.jr__price b{font-family:var(--f-display);font-weight:600;font-size:clamp(2rem,3.2vw,2.5rem);line-height:1;color:#7A2839}
+.jr__price span{font-size:.92rem;color:var(--muted)}
+.jr__price--soon b{font-size:clamp(1.5rem,2.4vw,1.8rem)}
+.jr__rec{font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;font-weight:600;color:#7A2839;margin-top:6px}
+.jr__list{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.96rem}
+.jr__list li{display:flex;gap:10px;align-items:flex-start}
+.jr__list svg{flex:none;width:18px;height:18px;margin-top:3px;padding:2px;border-radius:50%;background:#F0D3D8;color:#7A2839}
+.jr__tbd{font-size:.95rem;font-style:italic;color:var(--muted)}
+.jr__st--hi .jr__k,.jr__st--hi .jr__what,.jr__st--hi .jr__price span{color:rgba(245,237,225,.78)}
+.jr__st--hi .jr__card h3,.jr__st--hi .jr__price b,.jr__st--hi .jr__rec{color:var(--ivory)}
+.jr__st--hi .jr__price{border-color:rgba(245,237,225,.28)}
+.jr__st--hi .jr__list svg{background:rgba(240,211,216,.25);color:var(--ivory)}
+.gift{display:flex;align-items:center;gap:16px;margin-top:clamp(20px,3vw,32px);padding:16px clamp(18px,2.6vw,26px);border-radius:var(--r-tile);background:#fff;border:1px dashed rgba(122,40,57,.35)}
+.gift__ic{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#F0D3D8;color:#7A2839}
+.gift__ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.gift b{color:#7A2839}
+/* animation */
+.jr.pre .jr__fill{transform:scaleX(0)}
+.jr.pre .jr__node{transform:scale(.6);opacity:0}
+.jr.pre .jr__card{opacity:0;transform:translateY(28px)}
+.jr.pre.is-on .jr__fill{transform:scaleX(1);transition:transform 1.8s cubic-bezier(.45,0,.2,1) .25s}
+.jr.pre.is-on .jr__node{transform:none;opacity:1;transition:transform .55s cubic-bezier(.3,1.6,.5,1),opacity .3s;transition-delay:calc(var(--k) * .8s + .1s)}
+.jr.pre.is-on .jr__card{opacity:1;transform:none;transition:opacity .7s ease,transform .8s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--k) * .8s + .3s)}
+.jr.is-on .jr__st--hi .jr__node{animation:jrPulse 2.4s ease-out 2.4s infinite}
+@keyframes jrPulse{0%{box-shadow:0 0 0 0 rgba(122,40,57,.45)}70%{box-shadow:0 0 0 16px rgba(122,40,57,0)}100%{box-shadow:0 0 0 0 rgba(122,40,57,0)}}
+@media (max-width:860px){
+.jr{grid-template-columns:minmax(0,1fr);gap:22px;max-width:520px;margin-inline:auto}
+.jr__track{top:25px;bottom:25px;left:24px;right:auto;width:3px;height:auto}
+.jr__fill{background:linear-gradient(180deg,#F0D3D8,#7A2839);transform-origin:top;transform:scaleY(1)}
+.jr.pre .jr__fill{transform:scaleY(0)}
+.jr.pre.is-on .jr__fill{transform:scaleY(1)}
+.jr__st{flex-direction:row;align-items:flex-start;gap:14px}
+.jr__node{flex:none}
+}
+@media (prefers-reduced-motion:reduce){.jr.is-on .jr__st--hi .jr__node{animation:none}}
 .foot__legal{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px solid rgba(245,237,225,.14);font-size:.82rem;color:rgba(245,237,225,.72)}
 @media (max-width:860px){.team--2{grid-template-columns:1fr;max-width:460px}}
 </style>
@@ -1789,51 +1837,47 @@ html.reading,html.reading body{overflow:hidden}
   <div class="wrap">
     <div class="sec__head">
       <h2 id="h-prices">Votre chemin avec SkinMi</h2>
-      <p class="lede">Tout commence par un Rituel Cocon : votre première découverte. Ensuite, c'est vous qui choisissez comment continuer.</p>
+      <p class="lede">Trois étapes, à votre rythme. On commence par se découvrir, puis vous choisissez comment continuer.</p>
     </div>
-    <ol class="path">
-      <li class="path__step">
-        <span class="path__n">1</span>
-        <small class="path__k">Découvrir</small>
-        <h3>Le Rituel Cocon</h3>
-        <p>Votre première rencontre avec SkinMi, pour découvrir le concept et votre peau.</p>
-        <b class="path__p">50 €</b>
+    <ol class="jr" id="journey">
+      <li class="jr__track" aria-hidden="true"><i class="jr__fill"></i></li>
+      <li class="jr__st" style="--k:0">
+        <div class="jr__node"><span>1</span></div>
+        <article class="jr__card">
+          <small class="jr__k">Étape 1 · Découvrir</small>
+          <h3>Le Rituel Cocon</h3>
+          <p class="jr__what">Votre première rencontre avec SkinMi, pour découvrir le concept.</p>
+          <div class="jr__price"><b>50 €</b><span>une séance</span></div>
+          <p class="jr__rec">Vous recevez</p>
+          <ul class="jr__list"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Le massage Yun, le massage éclat</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Une analyse de peau</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Votre routine de soin du visage adaptée</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Un massage crânien</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Une finale au choix : Reiki ou relâchement du dos</span></li></ul>
+        </article>
       </li>
-      <li class="path__step path__step--hi">
-        <span class="path__n">2</span>
-        <small class="path__k">Prendre le rythme</small>
-        <h3>Un temps pour soi</h3>
-        <p>3 rituels sur 2 mois, à réserver à votre rythme, pour que le soin devienne une habitude.</p>
-        <b class="path__p">129 €</b>
+      <li class="jr__st jr__st--hi" style="--k:1">
+        <div class="jr__node"><span>2</span></div>
+        <article class="jr__card">
+          <small class="jr__k">Étape 2 · Prendre le rythme</small>
+          <h3>Un temps pour soi</h3>
+          <p class="jr__what">Vous avez aimé ? On continue, pour que le soin devienne une habitude.</p>
+          <div class="jr__price"><b>129 €</b><span>soit 43 € le rituel</span></div>
+          <p class="jr__rec">Vous recevez</p>
+          <ul class="jr__list"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>3 Rituels Cocon complets</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Valables 2 mois</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>À réserver à votre rythme</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>3 soins pour un prix doux</span></li></ul>
+        </article>
       </li>
-      <li class="path__step">
-        <span class="path__n">3</span>
-        <small class="path__k">Aller plus loin</small>
-        <h3>Le coaching 6 mois</h3>
-        <p>Un accompagnement dans la durée, pour aller au bout de vos objectifs.</p>
-        <b class="path__p path__p--soon">Détails à venir</b>
+      <li class="jr__st" style="--k:2">
+        <div class="jr__node"><span>3</span></div>
+        <article class="jr__card">
+          <small class="jr__k">Étape 3 · Aller plus loin</small>
+          <h3>Le coaching 6 mois</h3>
+          <p class="jr__what">Un accompagnement dans la durée, pour aller au bout de vos objectifs.</p>
+          <div class="jr__price jr__price--soon"><b>Bientôt</b><span>détails et tarif à venir</span></div>
+          <p class="jr__rec">Vous recevez</p>
+          <p class="jr__tbd">Le contenu du coaching sera présenté très bientôt.</p>
+        </article>
       </li>
     </ol>
-    <h3 class="prices__t">Nos tarifs</h3>
-    <div class="prices__grid">
-      <article class="pcard">
-        <h3 class="pcard__k">Le Rituel Cocon</h3>
-        <p class="pcard__p">50 €</p>
-        <p class="pcard__s">à l'unité, pour découvrir</p>
-        <ul class="pcard__l"><li>Un moment pour vous</li><li>Mardi soir, samedi ou dimanche</li><li>Sur réservation</li></ul>
-      </article>
-      <article class="pcard pcard--hi">
-        <h3 class="pcard__k">Un temps pour soi</h3>
-        <p class="pcard__p">129 €</p>
-        <p class="pcard__s">3 rituels, soit 43 € le rituel</p>
-        <ul class="pcard__l"><li>Valable 2 mois</li><li>À réserver à votre rythme</li><li>3 soins pour un prix doux</li></ul>
-      </article>
-      <article class="pcard">
-        <h3 class="pcard__k">Une amie, un cadeau</h3>
-        <p class="pcard__p">offert</p>
-        <p class="pcard__s">pour vous</p>
-        <ul class="pcard__l"><li>Amenez une amie</li><li>Un soin de 20 min de votre choix</li><li>Dès que votre amie prend un pack</li></ul>
-      </article>
+    <div class="gift">
+      <span class="gift__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="9" width="17" height="11" rx="1.5"/><path d="M2.5 9h19v-3h-19zM12 6v14M12 6c-1.5-3-5-3.5-5-1s3 1 5 1c2 0 5 1.5 5-1s-3.5-2-5 1"/></svg></span>
+      <p><b>Une amie, un cadeau.</b> Amenez une amie : dès qu'elle prend un pack, un soin de 20 min de votre choix vous est offert.</p>
     </div>
     <div class="when">
       <h3>Quand ?</h3>
@@ -3912,6 +3956,14 @@ addEventListener("scroll",onScroll,{passive:true}); onScroll();
 
 
 
+
+/* Parcours : la ligne se trace, les étapes apparaissent l'une après l'autre */
+(function(){
+  const J=document.getElementById("journey"); if(!J) return;
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window)){J.classList.add("is-on");return}
+  J.classList.add("pre");
+  new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){J.classList.add("is-on");o.disconnect()}},{threshold:.2}).observe(J);
+})();
 
 /* Les 4 leviers : les lignes glissent l'une après l'autre */
 (function(){
