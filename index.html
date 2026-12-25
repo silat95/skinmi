@@ -1613,6 +1613,24 @@ html.reading,html.reading body{overflow:hidden}
 .final .btn.js-wa{animation-name:waPulseL}
 @keyframes waPulseL{0%{box-shadow:0 0 0 3px rgba(240,211,216,.35),0 0 0 3px rgba(240,211,216,.5)}70%{box-shadow:0 0 0 3px rgba(240,211,216,.35),0 0 0 18px rgba(240,211,216,0)}100%{box-shadow:0 0 0 3px rgba(240,211,216,.35),0 0 0 3px rgba(240,211,216,0)}}
 @media (prefers-reduced-motion:reduce){.btn.js-wa::after,.hero__cta .btn.js-wa,.final .btn.js-wa{animation:none}}
+/* Boutons de réservation : encore plus visibles */
+.btn.js-wa{font-size:1.08rem;padding:1.2em 1.9em;letter-spacing:.015em}
+.btn--big.js-wa{font-size:1.18rem;padding:1.3em 2.2em}
+.btn--primary.js-wa{background:linear-gradient(135deg,#C8405F 0%,#9A2E47 50%,#6E1F31 100%);box-shadow:0 0 0 3px #fff,0 0 0 6px rgba(200,64,95,.35),0 18px 40px -10px rgba(154,46,71,.85)}
+.btn--primary.js-wa:hover{background:linear-gradient(135deg,#D4486A 0%,#A8344E 50%,#7A2839 100%);box-shadow:0 0 0 3px #fff,0 0 0 8px rgba(200,64,95,.45),0 22px 44px -10px rgba(154,46,71,.9)}
+.btn--light.js-wa{background:#fff;color:#7A2839;box-shadow:0 0 0 3px #F0D3D8,0 0 0 7px rgba(240,211,216,.3),0 18px 40px -12px rgba(20,4,8,.6)}
+.btn--primary.js-wa,.btn--light.js-wa{animation:waBeat 2.8s ease-in-out 1.5s infinite}
+@keyframes waBeat{0%,55%,100%{transform:none}62%{transform:scale(1.045)}70%{transform:scale(.99)}78%{transform:scale(1.025)}86%{transform:none}}
+.btn.js-wa:hover{animation-play-state:paused}
+.nav .btn.js-wa{padding:.85em 1.3em;font-size:.95rem;animation:none}
+.foldrow .btn.js-wa,.bm .btn.js-wa,.faq__aside .btn.js-wa{animation:none}
+/* bouton flottant aussi sur ordinateur */
+@media (min-width:761px){
+.mbar{display:block;left:auto;right:clamp(16px,2.4vw,32px);bottom:clamp(16px,2.4vw,32px);padding:0;background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;transform:translateY(200%);opacity:0;pointer-events:none;transition:transform .35s ease,opacity .3s ease}
+.mbar.is-on{opacity:1;pointer-events:auto}
+.mbar .btn{width:auto;font-size:1.05rem;padding:1.05em 1.7em}
+}
+@media (prefers-reduced-motion:reduce){.btn--primary.js-wa,.btn--light.js-wa{animation:none}}
 .foot__legal{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px solid rgba(245,237,225,.14);font-size:.82rem;color:rgba(245,237,225,.72)}
 @media (max-width:860px){.team--2{grid-template-columns:1fr;max-width:460px}}
 </style>
