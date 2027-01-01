@@ -1705,6 +1705,9 @@ html.reading,html.reading body{overflow:hidden}
 @media (max-width:900px){.cz__top{grid-template-columns:minmax(0,1fr)}.cz__ph{max-width:520px;transform:none}.cz.pre.in .cz__ph{transform:none}.cz__feat ul{grid-template-columns:minmax(0,1fr)}
 .cz__tl{grid-template-columns:repeat(2,minmax(0,1fr))}.cz__line{display:none}.cz__price{grid-template-columns:minmax(0,1fr)}.cz__amt{grid-row:auto}}
 @media (prefers-reduced-motion:reduce){.cz::before{animation:none}}
+.jr__tag{align-self:flex-start;margin:2px 0 4px;padding:.3em .85em;border-radius:99px;font-size:.78rem;font-weight:600;background:#F0D3D8;color:#7A2839}
+.jr__st--hi .jr__tag{background:rgba(240,211,216,.2);color:var(--ivory);box-shadow:inset 0 0 0 1px rgba(240,211,216,.45)}
+.cz__soin{margin:-6px 0 18px;color:var(--ink)}.cz__soin b{color:#7A2839}
 .foot__legal{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px solid rgba(245,237,225,.14);font-size:.82rem;color:rgba(245,237,225,.72)}
 @media (max-width:860px){.team--2{grid-template-columns:1fr;max-width:460px}}
 </style>
@@ -1960,6 +1963,7 @@ html.reading,html.reading body{overflow:hidden}
         <article class="jr__card">
           <small class="jr__k">Étape 2 · Prendre le rythme</small>
           <h3>Un temps pour soi</h3>
+          <span class="jr__tag">Skincare &amp; bien-être</span>
           <p class="jr__what">Vous avez aimé ? On continue, pour que le soin devienne une habitude.</p>
           <div class="jr__price"><b>129 €</b><span>soit 43 € le rituel</span></div>
           <p class="jr__rec">Vous recevez</p>
@@ -1971,10 +1975,11 @@ html.reading,html.reading body{overflow:hidden}
         <article class="jr__card">
           <small class="jr__k">Étape 3 · Aller plus loin</small>
           <h3>SkinMi Coaching</h3>
+          <span class="jr__tag">100 % skincare, avec un soin</span>
           <p class="jr__what">Votre skincoach, mois après mois : parcours conseillé sur 6 mois.</p>
           <div class="jr__price"><b>39 €</b><span>par mois · sans engagement</span></div>
           <p class="jr__rec">Vous recevez</p>
-          <ul class="jr__list"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1 rendez-vous d'1 h par mois</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Une routine ajustée chaque mois</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Conseils sur les actifs et les produits K-Beauty</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Suivi et conseils par WhatsApp</span></li></ul>
+          <ul class="jr__list"><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1 rendez-vous d'1 h par mois, avec un soin du visage</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Une routine ajustée chaque mois</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Conseils sur les actifs et les produits K-Beauty</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Suivi et conseils par WhatsApp</span></li></ul>
           <a class="jr__more" href="#coaching">Découvrir le coaching →</a>
         </article>
       </li>
@@ -2006,7 +2011,7 @@ html.reading,html.reading body{overflow:hidden}
         <div class="cz__price">
           <p class="cz__amt"><b>39 €</b><span>/ mois</span></p>
           <p class="cz__conseil">Parcours conseillé : 6 mois</p>
-          <ul><li>1 rendez-vous d'1 h par mois</li><li>Sans engagement</li><li>Vous arrêtez quand vous voulez</li></ul>
+          <ul><li>1 rendez-vous d'1 h par mois, avec un soin du visage</li><li>Sans engagement</li><li>Vous arrêtez quand vous voulez</li></ul>
         </div>
       </div>
       <figure class="cz__ph"><img src="img/coaching.webp?v=2" width="1000" height="1039" loading="lazy" decoding="async" alt="Visuel SkinMi Coaching : « Et si votre peau avait son coach ? », votre skincoach ajuste votre routine chaque mois, 39 € par mois sans engagement"></figure>
@@ -2014,6 +2019,7 @@ html.reading,html.reading body{overflow:hidden}
 
     <div class="cz__feat">
       <h3>Chaque mois, 1 heure pour votre peau</h3>
+      <p class="cz__soin">À chaque rendez-vous, un <b>soin du visage</b> avec votre routine skincare.</p>
       <ul><li><span class="cz__star" aria-hidden="true">✦</span>Évaluation cosmétique de la peau</li><li><span class="cz__star" aria-hidden="true">✦</span>Compréhension des besoins de votre peau</li><li><span class="cz__star" aria-hidden="true">✦</span>Création d'une routine skincare personnalisée</li><li><span class="cz__star" aria-hidden="true">✦</span>Conseils sur les actifs cosmétiques</li><li><span class="cz__star" aria-hidden="true">✦</span>Découverte des produits K-Beauty</li><li><span class="cz__star" aria-hidden="true">✦</span>Suivi de l'évolution de votre routine</li><li><span class="cz__star" aria-hidden="true">✦</span>Accompagnement et conseils par WhatsApp</li></ul>
     </div>
 
